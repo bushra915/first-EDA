@@ -1,2 +1,3 @@
 # first-EDA
-eda on sales data by using pandas data profiling
+<br>
+eda on sales data by using pandas y-data profiling library
